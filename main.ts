@@ -1,6 +1,11 @@
 // Entry program for the boost-x-daily-20261204-0800 bounty on make.fun.
 // Node 22, standard library only.
 //
+// For this round the program copies POSTS.json to /output: the four
+// @cancan2799 quote posts for boost-x-daily 20261204, each carrying
+// the play code makefun-blender-topaz-urchin. It only validates the
+// addresses first, then hands the file's exact bytes over untouched.
+//
 // The entry is four of my own quote posts on X, all from @cancan2799.
 // Each one quotes a different recent post from @makefunai and carries
 // @makefunai plus the play code makefun-blender-topaz-urchin in words
